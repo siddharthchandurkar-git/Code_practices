@@ -11,3 +11,6 @@ if len(s) != len(t):
                 return False
         
         return True
+
+#My brute approach
+return sorted(s) = sorted(t)
