@@ -12,3 +12,8 @@ class Solution:
             if customer_total > richest_customer:
                 richest_customer = customer_total
         return richest_customer  
+
+#Using Generator Expression(One Line Code)
+class Solution:
+    def maximumWealth(self, accounts: list[list[int]]) -> int:
+        return max(sum(customer) for customer in accounts)
